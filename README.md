@@ -8,106 +8,235 @@
 
 ## 1. Project Description
 
-**ARUSUVAI (அறுசுவை)** is a responsive, editorial-grade demonstration website created for a luxury traditional South Indian pure vegetarian fine-dining restaurant concept. Designed around the classical Tamil culinary philosophy of *Arusuvai* (the harmony of six tastes), the website pairs a Royal Maroon (`#4A101B`), Dark Burgundy (`#2B0B12`), Antique Gold (`#C5A15A`), and Warm Ivory (`#F7F1E5`) palette with authentic culinary photography.
+**ARUSUVAI (அறுசுவை)** is a traditional South Indian pure vegetarian restaurant website created to showcase authentic South Indian food, culture, and hospitality through a modern digital experience.
 
-> **Demonstration Content Notice:** ARUSUVAI is an illustrative demonstration brand created for Internship Task 3. All menu prices, contact placeholders, business hours, map coordinates, sample testimonials, and reservation confirmations are demonstration content only and do not represent a live commercial establishment or verified restaurant history.
+The website features an elegant design inspired by traditional South Indian aesthetics, combining warm colours, food imagery, and a user-friendly layout.
 
----
+This project was developed as part of **Task 3 – Local Business Website & Live Pitch Project** for the Future Interns Full Stack Web Development Internship.
 
-## 2. Technologies Used
-
-- **HTML5**: Semantic document structure (`<header>`, `<main>`, `<section>`, `<article>`, `<figure>`, `<footer>`), accessible ARIA landmarks, and SEO/OpenGraph metadata.
-- **CSS3**: Pure custom CSS using CSS variables, Flexbox, CSS Grid, responsive media queries, smooth hover transitions, and `prefers-reduced-motion` accessibility support.
-- **Vanilla JavaScript (ES6+)**: Zero-dependency client-side interactivity for menu category filtering, sticky navigation tracking, mobile drawer navigation, gallery lightbox previews, client-side reservation form validation, and configurable WhatsApp enquiry links.
-- **Google Fonts**: `Cormorant Garamond` (Serif Display), `DM Sans` (Body Typography), and `Noto Serif Tamil` (Tamil Script).
+**Note:** ARUSUVAI is a demonstration project created for internship purposes. It is not a real operating restaurant. Menu prices, contact details, business hours, map information, testimonials, and reservation confirmations are illustrative.
 
 ---
 
-## 3. Project Structure
+## 2. Live Website & GitHub Repository
 
-```text
-ARUSUVAI/
-├── index.html          # Complete semantic HTML5 single-page website
-├── style.css           # Royal maroon, antique gold & warm ivory CSS3 stylesheet
-├── script.js           # Interactive menu, gallery, navigation & form validation
-├── src/assets/images/  # High-resolution culinary & dining room photography
-└── README.md           # Documentation, screenshot checklist & business pitch
-```
+- **Live Website:** https://future-fs-03-74jz.vercel.app/
+- **GitHub Repository:** https://github.com/keerthanaravikumar18/FUTURE_FS_03
+- **Deployment Platform:** Vercel
+
+---
+
+## 3. Technologies Used
+
+- React
+- TypeScript
+- Vite
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts:
+  - Cormorant Garamond
+  - DM Sans
+  - Noto Serif Tamil
 
 ---
 
 ## 4. Key Features
 
-- **Sticky Editorial Header & Mobile Drawer**: Three-zone top navigation bar with active scroll highlighting, gold primary action CTA, and accessible mobile menu drawer.
-- **Full-Screen Banana-Leaf Hero**: Dramatic South Indian feast photography with readable dark burgundy scrim, serif lockup (`ARUSUVAI · அறுசுவை`), and dual navigation actions.
-- **Culinary Story Section**: Two-column editorial narrative highlighting the six-taste philosophy without fabricated business history.
-- **Signature Dishes Showcase**: Six signature vegetarian classics (*Ghee Roast Dosa*, *Mini Idli with Sambar*, *Traditional South Indian Meals*, *Ven Pongal*, *Medhu Vada*, and *Masala Dosa*) with clearly marked demo pricing.
-- **Interactive Digital Menu**: Seven filterable categories (*Breakfast*, *Dosa Varieties*, *Idli & Vada*, *Traditional Meals*, *Rice Specialities*, *Beverages*, and *Traditional Desserts*) rendered dynamically via JavaScript.
-- **Chef's Special Showcase**: Deep royal maroon spotlight featuring the *Traditional South Indian Thali*, *Ghee Podi Dosa*, and *Special Mini Tiffin*.
-- **Ambience & Culinary Gallery**: Interactive bento grid with keyboard-accessible lightbox modal preview.
-- **Validated Table Reservation Form**: Client-side validation for guest details, party size, future date, and seating time, displaying a clearly labelled demonstration preview receipt.
-- **Sample Impressions & Demo Contact**: Clearly labelled illustrative guest impressions, sample hours, configurable WhatsApp enquiry link, and map embed placeholder.
+### Website Design
+- Modern and responsive restaurant website.
+- Traditional South Indian-inspired visual theme.
+- Sticky navigation header.
+- Mobile-friendly navigation drawer.
+- Attractive homepage with a food-inspired hero section.
+
+### Restaurant Sections
+- About the restaurant and its culinary story.
+- Signature dishes section.
+- Menu section with seven food categories.
+- Chef's special section.
+- Food gallery with lightbox functionality.
+
+### Interactive Features
+- Responsive navigation.
+- Interactive food gallery.
+- Reservation form with client-side validation.
+- Demonstration reservation confirmation.
+- Contact section with illustrative contact information.
+- WhatsApp and map links/placeholders.
+
+### User Experience
+- Clean and organized layout.
+- Smooth navigation between sections.
+- Responsive design for desktop and mobile devices.
+- Easy-to-use interface.
 
 ---
 
-## 5. Instructions to Run Locally
+## 5. Project Structure
 
-No backend, database, or external API key is required.
-
-### Option A — Static HTTP Server (Recommended for Pure Frontend Preview)
-1. Clone or download the project repository.
-2. Open a terminal in the project root directory.
-3. Start any lightweight static server:
-   ```bash
-   npx serve .
-   ```
-   *(Or use the **Live Server** extension in VS Code and click **Go Live** on `index.html`.)*
-4. Open the displayed `http://localhost:...` URL in your browser.
-
-### Option B — Vite Development Server (Workspace Preview)
-1. Install dependencies once:
-   ```bash
-   npm install
-   ```
-2. Start the preview server on port 3000:
-   ```bash
-   npm run dev
-   ```
+```text
+FUTURE_FS_03/
+│
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
+```
 
 ---
 
-## 6. Screenshot Checklist (Internship Submission)
+## 6. How to Run the Project Locally
 
-Capture clean screenshots across desktop (`1440px`) and mobile (`390px`) viewports covering:
-- [ ] **Hero Section** (Desktop & Mobile) showing `ARUSUVAI · அறுசுவை` and primary CTAs
-- [ ] **Our Story** section showing the culinary narrative and dining room image
-- [ ] **Signature Dishes** 3-column grid with demo pricing
-- [ ] **Interactive Explore Our Menu** showing at least two different active category tabs (*Breakfast*, *Dosa Varieties*, or *Traditional Meals*)
-- [ ] **Chef's Special** royal maroon spotlight section
-- [ ] **Ambience Gallery** grid & open lightbox preview modal
-- [ ] **Table Reservation Form** showing both validation error feedback and the demo confirmation summary
-- [ ] **Contact & Footer** showing the WhatsApp enquiry link, map placeholder, and mobile navigation drawer
+### Prerequisites
+
+Make sure the following are installed:
+
+- Node.js
+- npm
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/keerthanaravikumar18/FUTURE_FS_03.git
+```
+
+### Step 2: Navigate to the Project Folder
+
+```bash
+cd FUTURE_FS_03
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal to view the website.
+
+### Production Build
+
+To create a production build, run:
+
+```bash
+npm run build
+```
 
 ---
 
-## 7. Business Pitch (For Local Restaurant Proposal)
+## 7. Deployment
 
-Local traditional South Indian restaurants often rely solely on third-party delivery aggregators or static social media pages, losing brand prestige, paying high aggregator commissions, and missing direct family-dining and catering enquiries.
+The ARUSUVAI website is deployed using **Vercel**.
 
-The **ARUSUVAI** web experience solves this by giving a local pure vegetarian restaurant a flagship digital storefront that:
-1. **Elevates Brand Perception**: Positions traditional dishes like banana-leaf meals, ghee roast dosa, and filter coffee in a refined, five-star aesthetic that justifies dine-in visits and festive group bookings.
-2. **Showcases Offerings Clearly**: Replaces hard-to-read PDF menus on mobile phones with a fast, filterable interactive menu across seven distinct categories.
-3. **Captures Direct Enquiries**: Routes diners directly to table reservation requests and one-tap WhatsApp enquiries without intermediary fees.
-4. **Customizes Effortlessly**: Built with clean, dependency-free HTML, CSS, and JavaScript so a real restaurant's verified address, authentic photographs, live pricing, and WhatsApp Business number can be plugged in within hours.
+- **Live Website:** https://future-fs-03-74jz.vercel.app/
+- **Source Code:** https://github.com/keerthanaravikumar18/FUTURE_FS_03
+
+The project is connected to GitHub, allowing updates to the repository to be deployed through Vercel.
 
 ---
 
-## 8. Live Pitch Script (For Presenting to a Local Restaurant Owner)
+## 8. Website Screenshots
 
-> *"Good afternoon! Thank you for taking a few minutes to look at this demonstration website I built specifically for a traditional South Indian pure vegetarian dining experience.*
->
-> *Today, when families or corporate groups search online for an authentic South Indian meal or festive tiffin, they usually find crowded delivery apps or blurry menu photos. What I wanted to show you is how your restaurant can present its craft with the warmth and prestige of a five-star heritage dining brand.*
->
-> *Here at the top, guests immediately see the restaurant's identity, clean photography of traditional banana-leaf dining, and two clear actions: exploring the menu or reserving a table. On mobile phones—where most diners browse—every dish category from Breakfast and Dosa Varieties to Traditional Meals and Filter Coffee filters instantly without pinching or zooming through a PDF.*
->
-> *Right now, all names, pricing, testimonials, and contact details on this preview are clearly marked sample demonstration data—nothing here claims to be a live business yet. If you like this direction, we can replace these sample details with your real dishes, authentic kitchen photography, verified address, Google Maps embed, and your direct WhatsApp number so guests can enquire and book tables straight from your own website."*
+The website includes the following sections:
+
+1. Homepage and Hero Section
+2. About the Restaurant
+3. Signature Dishes
+4. Food Menu
+5. Chef's Special
+6. Food Gallery
+7. Reservation Section
+8. Contact Section
+
+Screenshots can be added here to showcase the website's design and functionality.
+
+---
+
+## 9. Business Pitch
+
+### Business Name
+**ARUSUVAI (அறுசுவை)**
+
+### Business Concept
+ARUSUVAI is a traditional South Indian pure vegetarian restaurant concept focused on providing an authentic dining experience through traditional flavours and hospitality.
+
+### Target Audience
+- Families
+- Students
+- Working professionals
+- Food lovers
+- People interested in traditional South Indian cuisine
+
+### Website Purpose
+The website provides visitors with an online platform to:
+
+- Explore the restaurant concept.
+- Discover signature dishes and menu categories.
+- View food photographs.
+- Find contact information.
+- Submit a demonstration table reservation request.
+
+### Future Enhancements
+- Online food ordering.
+- Secure payment integration.
+- Real-time table reservation system.
+- Customer login and registration.
+- Restaurant management dashboard.
+- Admin panel for menu updates.
+
+---
+
+## 10. Live Pitch Script
+
+**Good morning everyone!**
+
+I am presenting my project, **ARUSUVAI**, a traditional South Indian pure vegetarian restaurant website.
+
+The main idea behind this project is to create a modern and user-friendly digital platform that represents the taste and tradition of South Indian cuisine.
+
+The website includes restaurant information, signature dishes, food menus, a gallery, and a reservation form.
+
+I used modern web technologies to create a responsive design that works across different devices.
+
+This project helped me improve my practical knowledge of web development, website design, and deployment.
+
+Thank you!
+
+---
+
+## 11. Developed By
+
+**Keerthana R**
+
+B.Tech Information Technology Student
+
+- **GitHub:** https://github.com/keerthanaravikumar18
+- **LinkedIn:** https://www.linkedin.com/in/keerthana-r-5ab91b383/
+
+---
+
+## 12. Internship Details
+
+**Internship:** Future Interns  
+**Domain:** Full Stack Web Development  
+**Task:** Task 3 – Local Business Website & Live Pitch Project
+
+---
+
+*Designed and developed as an internship project by Keerthana R.*
